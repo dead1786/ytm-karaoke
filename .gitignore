@@ -1,0 +1,5 @@
+lyrics_cache/
+settings.json
+ytm-err.log
+__pycache__/
+*.pyc
